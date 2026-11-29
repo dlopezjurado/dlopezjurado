@@ -1,18 +1,18 @@
 **[Read in English](README.md)**
 
 <p align="center">
-  <a href="https://dlopezjurado.github.io/"><img src="readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a>
+  <a href="https://dlopezjurado.github.io/"><img src="assets/readme/readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a>
 </p>
 
 # Daniel López Jurado
 
 **Curioso por naturaleza. Creativo por necesidad. Siempre aprendiendo.**
 
-[![WEB · PERSONAL](readme-web.svg)](https://dlopezjurado.github.io/)
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
-[![LINKEDIN · DANIEL](readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
+[![WEB · PERSONAL](assets/readme/es/readme-web.svg)](https://dlopezjurado.github.io/)
+[![CONTACTO · CONVERSEMOS](assets/readme/es/readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+[![LINKEDIN · DANIEL](assets/readme/es/readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
 
-![Aprender, explorar y compartir](readme-banner-perfil.svg)
+![Aprender, explorar y compartir](assets/readme/es/readme-banner-perfil.svg)
 
 <details>
 <summary>🧭 Por dónde empezar</summary>
@@ -38,11 +38,11 @@ Me gusta pensar que voy estrenando nuevas versiones de mí mismo: aprendo algo, 
 <a id="lo-que-conecta-mis-intereses"></a>
 ## 🗺️ Lo que conecta mis intereses
 
-![DOCENCIA · FORMACIÓN PROFESIONAL](readme-fp.svg)
-![TERRITORIO · TOPOGRAFÍA · GIS · BIM](readme-geo.svg)
-![IA · EXPLORACIÓN APLICADA](readme-ai.svg)
-![IMAGEN · FOTOGRAFÍA · VÍDEO](readme-image.svg)
-![VIAJES · MOTO · EXPLORACIÓN](readme-moto.svg)
+![DOCENCIA · FORMACIÓN PROFESIONAL](assets/readme/es/readme-fp.svg)
+![TERRITORIO · TOPOGRAFÍA · GIS · BIM](assets/readme/es/readme-geo.svg)
+![IA · EXPLORACIÓN APLICADA](assets/readme/es/readme-ai.svg)
+![IMAGEN · FOTOGRAFÍA · VÍDEO](assets/readme/es/readme-image.svg)
+![VIAJES · MOTO · EXPLORACIÓN](assets/readme/es/readme-moto.svg)
 
 | Ámbito | Qué me mueve |
 |---|---|
@@ -89,10 +89,10 @@ Me interesa llegar a personas con ganas de aprender, enseñar o construir algo q
 
 Si una idea, un recurso o un proyecto te hace pensar que podríamos aprender algo juntos, me gustará conocerlo.
 
-[![LINKEDIN · DANIEL](readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
-[![INSTAGRAM · IMAGEN Y VIAJES](readme-instagram.svg)](https://www.instagram.com/dlopezjurado.lab/)
-[![X · FOTODANIMOTO](readme-x.svg)](https://x.com/FotoDaniMoto)
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+[![LINKEDIN · DANIEL](assets/readme/es/readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
+[![INSTAGRAM · IMAGEN Y VIAJES](assets/readme/es/readme-instagram.svg)](https://www.instagram.com/dlopezjurado.lab/)
+[![X · FOTODANIMOTO](assets/readme/es/readme-x.svg)](https://x.com/FotoDaniMoto)
+[![CONTACTO · CONVERSEMOS](assets/readme/es/readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
 
 ---
 
