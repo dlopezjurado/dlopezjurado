@@ -1,99 +1,80 @@
-<p align="center">
-  <a href="https://dlopezjurado.github.io/"><img src="readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a>
-</p>
-
 # Daniel López Jurado
 
-**Curioso por naturaleza. Creativo por necesidad. Siempre aprendiendo.**
+**[Leer en español](README.es.md)**
 
-[![WEB · PERSONAL](readme-web.svg)](https://dlopezjurado.github.io/)
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
-[![LINKEDIN · DANIEL](readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
+<p align="center"><a href="https://dlopezjurado.github.io/"><img src="readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a></p>
 
-![Aprender, explorar y compartir](readme-banner-perfil.svg)
+**Curious by nature. I need to create, and I’m always learning.**
+
+[Personal website](https://dlopezjurado.github.io/) · [Get in touch](https://dlopezjurado.github.io/#contacto) · [LinkedIn](https://www.linkedin.com/in/daniellopezjurado/)
 
 <details>
-<summary>🧭 Por dónde empezar</summary>
+<summary>Where to start</summary>
 
-- [Quién soy](#quien-soy)
-- [Lo que conecta mis intereses](#lo-que-conecta-mis-intereses)
-- [Aprender para compartir](#aprender-para-compartir)
-- [Una vida que también se aprende viajando](#una-vida-que-tambien-se-aprende-viajando)
-- [Lo que estoy creando](#lo-que-estoy-creando)
-- [Conversemos](#conversemos)
+- [About me](#about-me)
+- [What connects my interests](#what-connects-my-interests)
+- [Learning and sharing](#learning-and-sharing)
+- [What travel has taught me](#what-travel-has-taught-me)
+- [What I’m building](#what-im-building)
+- [Let’s talk](#lets-talk)
 
 </details>
 
-<a id="quien-soy"></a>
-## 👋 Quién soy
+## About me
 
-Soy Daniel López Jurado, Ingeniero Técnico en Topografía y profesor de Formación Profesional en el ámbito de Construcciones Civiles y Edificación.
+I’m Daniel López Jurado. I trained as a surveying engineer and teach vocational courses in civil engineering and construction.
 
-Pero mi curiosidad no suele quedarse dentro de una asignatura. Puede empezar en un mapa, pasar por una pregunta de clase y acabar en una aplicación, una imagen tomada desde un dron o una idea que necesito poner a prueba.
+My curiosity rarely stays within one subject. It might start with a map, lead to a question in class, and end up as an app, a photograph taken from a drone, or an idea I need to try out.
 
-Me gusta pensar que voy estrenando nuevas versiones de mí mismo: aprendo algo, lo conecto con lo que ya conozco y busco una forma de llevarlo a la práctica. La ciencia y la tecnología me llaman la atención, tanto en sus grandes avances como en esas soluciones sencillas que pueden mejorar el día de alguien.
+I like to think I’m always becoming a new version of myself. I learn something, connect it with what I already know, and look for a way to put it to work. Science and technology draw me in, from major breakthroughs to simple things that can make someone’s day a little better.
 
-<a id="lo-que-conecta-mis-intereses"></a>
-## 🗺️ Lo que conecta mis intereses
+## What connects my interests
 
-![DOCENCIA · FORMACIÓN PROFESIONAL](readme-fp.svg)
-![TERRITORIO · TOPOGRAFÍA · GIS · BIM](readme-geo.svg)
-![IA · EXPLORACIÓN APLICADA](readme-ai.svg)
-![IMAGEN · FOTOGRAFÍA · VÍDEO](readme-image.svg)
-![VIAJES · MOTO · EXPLORACIÓN](readme-moto.svg)
-
-| Ámbito | Qué me mueve |
+| Area | What I’m drawn to |
 |---|---|
-| **Territorio e ingeniería** | Topografía, cartografía, geodesia, sistemas de información geográfica y BIM aplicado a edificación e ingeniería civil. |
-| **Docencia y aprendizaje** | Hacer comprensibles conceptos difíciles, compartir recursos y mantener viva la formación continua de alumnos y profesores. |
-| **Tecnología aplicada** | Crear aplicaciones a medida y explorar cómo la IA puede ayudar a resolver necesidades educativas, técnicas y cotidianas. |
-| **Imagen y exploración** | Fotografía, vídeo y drones para guardar recuerdos, mirar desde otra perspectiva y digitalizar el terreno. |
-| **Moto y viajes** | Recorrer paisajes, buscar lugares menos transitados y compartir el camino con amigos. |
+| **Land and engineering** | Surveying, mapping, geodesy, GIS, and BIM for construction and civil engineering. |
+| **Teaching and learning** | Making difficult ideas easier to grasp, sharing resources, and keeping students and teachers learning. |
+| **Applied technology** | Building apps for specific needs and exploring where AI can help in education, technical work, and everyday life. |
+| **Images and exploration** | Photography, video, and drones help me keep memories, see places differently, and model the terrain. |
+| **Motorcycles and travel** | Following roads and trails through less travelled places and sharing the ride with friends. |
 
-<a id="aprender-para-compartir"></a>
-## 💡 Aprender para compartir
+## Learning and sharing
 
-El aula es uno de los lugares donde más aprendo. Me gusta despertar esa pregunta que aparece cuando alguien ve algo que no esperaba y empieza a querer entenderlo.
+The classroom is one of the places where I learn the most. I love that moment when someone sees something they didn’t expect and starts asking why.
 
-Además de mis clases, desarrollo talleres, comparto formación gratuita y promuevo grupos de profesores con los que seguir aprendiendo. Entiendo la docencia como una profesión que también necesita actualizar sus herramientas, sus preguntas y su manera de acercarse a las personas.
+Alongside my classes, I run workshops, share training for free, and bring teachers together so we can keep learning from one another. I think teaching calls for regularly rethinking our tools, the questions we ask, and how we connect with people.
 
-Mi forma de trabajar combina conocimientos técnicos, experiencia docente y herramientas de IA. Las ideas, la intención y las decisiones no salen de una plantilla: nacen de problemas que encuentro, conversaciones que me hacen pensar y cosas que todavía quiero aprender.
+I draw on my technical background and teaching experience, and I use AI tools in my work. The ideas and decisions come from problems I encounter, conversations that make me think, and things I still want to understand.
 
-<a id="una-vida-que-tambien-se-aprende-viajando"></a>
-## 🏍️ Una vida que también se aprende viajando
+## What travel has taught me
 
-Vivir y trabajar en **Estados Unidos y China** fue importante para mi trayectoria, y también para mi manera de mirar el mundo. La experiencia de vida fue tan decisiva como la laboral: otras personas, otras formas de enseñar y de trabajar, otros puntos de vista.
+Living and working in **the United States and China** changed the way I see the world. Life outside work mattered as much as the work itself. I met different people, encountered different ways of teaching and working, and learned to see things from other points of view.
 
-La moto ocupa un lugar especial en todo esto. Disfruto tanto viajando solo como acompañado, mezclando carretera y caminos, alejándome de las rutas más previsibles. Algunos de los mejores recuerdos vienen de esos viajes compartidos en los que el paisaje importa tanto como las personas que van contigo.
+Riding a motorcycle is a big part of my life. I enjoy travelling alone and with friends, mixing paved roads and trails and getting away from the usual routes. Some of my best memories are from trips where the people I rode with mattered every bit as much as the landscape.
 
-La fotografía, el vídeo y el dron me permiten volver a esos lugares de otra manera. A veces para contar lo vivido; otras, para convertir lo observado en un modelo del terreno sobre el que seguir trabajando.
+Photography, video, and drones let me return to those places in a different way. Sometimes I want to tell the story of a trip. Other times I want to turn what I saw into a terrain model I can work with.
 
-<a id="lo-que-estoy-creando"></a>
-## 🛠️ Lo que estoy creando
+## What I’m building
 
-| Línea de trabajo | En qué consiste | Dónde encontrarla |
+| Project | What it involves | Where to find it |
 |---|---|---|
-| **Laboratorio interactivo** | Experimentos para observar, manipular conceptos y aprender haciendo. | [Explorar los paneles](https://dlopezjurado.github.io/paneles/) |
-| **Aplicaciones personalizadas** | Herramientas educativas, técnicas y de uso cotidiano que preparo para necesidades concretas. | Por ahora, principalmente de uso privado. |
-| **Materiales y formación** | Recursos, talleres y propuestas para alumnado y profesorado. | Iré compartiendo una selección en mi [web personal](https://dlopezjurado.github.io/). |
-| **Imagen y recorridos** | Fotografía, vídeo, viajes en moto y exploración del territorio. | [Instagram](https://www.instagram.com/dlopezjurado.lab/) · [X](https://x.com/FotoDaniMoto) |
+| **Interactive Lab** | Experiments for exploring ideas and learning by trying things out. | [Explore the panels](https://dlopezjurado.github.io/paneles/) |
+| **Custom apps** | Educational, technical, and everyday tools that I build for specific needs. | Mostly for private use at the moment. |
+| **Learning materials and training** | Resources and workshops for students and teachers. | I’ll share a selection on my [personal website](https://dlopezjurado.github.io/). |
+| **Images and journeys** | Photography, video, motorcycle trips, and exploring the landscape. | [Instagram](https://www.instagram.com/dlopezjurado.lab/) · [X](https://x.com/FotoDaniMoto) |
 
-Estoy explorando también formas de ofrecer una formación más personalizada y de colaborar en proyectos donde la tecnología pueda resultar útil, tanto en educación como en actividades profesionales.
+I’m also exploring ways to offer more tailored training and to collaborate on projects where technology can help, in education or in professional practice.
 
-<a id="conversemos"></a>
-## 🤝 Conversemos
+## Let’s talk
 
-Me interesa llegar a personas con ganas de aprender, enseñar o construir algo que merezca la pena. Alumnado al que no doy clase, profesores con los que todavía no he coincidido y personas de otros ámbitos que vean una conexión posible con lo que hago.
+I’d like to meet people who want to learn, teach, or make something worthwhile. That includes students outside my own classroom, teachers I haven’t met yet, and people in other fields who see a connection with what I do.
 
-Si una idea, un recurso o un proyecto te hace pensar que podríamos aprender algo juntos, me gustará conocerlo.
+If an idea or a project makes you think we could learn something together, I’d be glad to hear about it.
 
-[![LINKEDIN · DANIEL](readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
-[![INSTAGRAM · IMAGEN Y VIAJES](readme-instagram.svg)](https://www.instagram.com/dlopezjurado.lab/)
-[![X · FOTODANIMOTO](readme-x.svg)](https://x.com/FotoDaniMoto)
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+[LinkedIn](https://www.linkedin.com/in/daniellopezjurado/) · [Instagram](https://www.instagram.com/dlopezjurado.lab/) · [X](https://x.com/FotoDaniMoto) · [Contact](https://dlopezjurado.github.io/#contacto)
 
 ---
 
 **+Imagina, +Investiga, +Innova... CREA**
 
-[Volver al principio ↑](#daniel-lópez-jurado)
+[Back to top](#daniel-lópez-jurado)
